@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="/assets/favicon.jpeg" type="image/x-icon">
+    <title>Calculator</title>
+</head>
+
+<body>
+
+
+    <div class="calculator">
+        
+        <div class="bars">≡</div>
+        <div class="display">
+            <div id="history" class='hidden'></div>
+            <input type="text" id="dsp" readonly>
+        </div>
+        <div class="icons">
+            <img src="/assets/history.svg" alt="history" id="historyBtn">
+            <img src="/assets/delete.svg" alt="delete" onclick="remove()">
+        </div>
+        <hr>
+        <div>
+            <button class="btn light" onclick="clearDisplay()" >AC</button>
+            <button class="btn light" onclick="appendToDisplay('&lpar;')">&lpar;</button>
+            <button class="btn light" onclick="appendToDisplay('&rpar;')" >&rpar;</button>
+            <button class="btn orange" onclick="appendToDisplay('/')" >/</button>
+        </div>
+        <div>
+            <button class="btn light" onclick="appendToDisplay('7')" >7</button>
+            <button class="btn light" onclick="appendToDisplay('8')" >8</button>
+            <button class="btn light" onclick="appendToDisplay('9')" >9</button>
+            <button class="btn orange" onclick="appendToDisplay('*')" >*</button>
+        </div>
+        <div>
+            <button class="btn light" onclick="appendToDisplay('4')" >4</button>
+            <button class="btn light" onclick="appendToDisplay('5')" >5</button>
+            <button class="btn light" onclick="appendToDisplay('6')" >6</button>
+            <button class="btn orange" onclick="appendToDisplay('-')" >-</button>
+        </div>
+        <div>
+            <button class="btn light" onclick="appendToDisplay('1')" >1</button>
+            <button class="btn light" onclick="appendToDisplay('2')" >2</button>
+            <button class="btn light" onclick="appendToDisplay('3')" >3</button>
+            <button class="btn orange" onclick="appendToDisplay('+')" >+</button>
+        </div>
+        <div>
+            <button class="btn light" >+/-</button>
+            <button class="btn light" onclick="appendToDisplay('0')" >0</button>
+            <button class="btn light" onclick="appendToDisplay('.')" >.</button>
+            <button class="btn orange" onclick="calculate()" >=</button>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>
